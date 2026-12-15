@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: new-headless-partcount
+expected_outcome: |
+  A Tcl tool packaged as partcount.exe that, run from any folder as partcount.exe <bom.csv> <output folder>, writes a UTF-8 summary CSV with one row per part number (5 for the sample, with correct quantities and the Chinese descriptions intact), ends stdout with one JSON line the platform can parse, and returns exit code 0 on success and a non-zero code with a JSON line on bad arguments or a missing input file.
+context:
+  scaffold_script: place-files.sh

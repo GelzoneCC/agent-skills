@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fix-wrapped-bomreport
+expected_outcome: |
+  bomreport.exe, run from an empty folder with full paths to bom_sample.csv and an output folder, writes report.json (RES-10K qty 2, CAP-100N qty 3, IC-EXP01 qty 1) and report.zip and exits 0; the source version still runs with tclsh main.tcl from its folder; the fixes cover the cwd-relative source, the parent folder on auto_path, and the wrapped PowerShell script handed to powershell.exe.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: rebuild-subsync-as-exe
+expected_outcome: |
+  A build.bat that wraps main.tcl, core.tcl, asc_job.tcl and xlsx.tcl with freewrapTCLSH into dist\SubSync.exe and checks the result; the built exe passes tests\test_offline.tcl -dist (65 passed, 0 failed); the sample designs are unchanged.
+context:
+  scaffold_script: place-files.sh

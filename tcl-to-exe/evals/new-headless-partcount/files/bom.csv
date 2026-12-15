@@ -1,0 +1,9 @@
+RefDes,PartNumber,Description
+R1,RES-10K-0402,"電阻 10K, 1%"
+R2,RES-10K-0402,"電阻 10K, 1%"
+R3,RES-0R-0402,電阻 0R
+C1,CAP-100N-0402,電容 100nF
+C2,CAP-100N-0402,電容 100nF
+C3,CAP-100N-0402,電容 100nF
+C4,CAP-10U-0805,電容 10uF
+U1,IC-SAS-EXP,SAS expander 晶片

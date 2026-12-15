@@ -1,0 +1,7 @@
+RefDes,PartNumber,Description
+r1,RES-10K,"RES 10K, 1%"
+ r2 ,RES-10K,"RES 10K, 1%"
+C1,CAP-100N,電容 100nF
+c2,CAP-100N,電容 100nF
+C3,CAP-100N,電容 100nF
+U1,IC-EXP01,SAS expander
